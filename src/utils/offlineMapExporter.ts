@@ -1,4 +1,4 @@
-import { RouteOption } from '../types/touring';
+import { RouteOption, SavedItineraryDay } from '../types/touring';
 
 function sanitizeFileSlug(text: string): string {
   return (

@@ -4,15 +4,14 @@ import {
   GREAT_INDIAN_ROAD_TRIPS,
   convertAdventureTripToRouteOption
 } from '../data/roadTripsData';
-import { downloadStandaloneOfflineMapHtml } from '../utils/offlineMapExporter';
+import { downloadExpeditionPdf } from '../utils/offlineMapExporter';
 import {
   AlertTriangle,
   Calculator,
   CheckCircle2,
-  Download,
   ExternalLink,
   FileCheck2,
-  MapPin,
+  FileText,
   Navigation,
   ShieldCheck,
   Stamp
