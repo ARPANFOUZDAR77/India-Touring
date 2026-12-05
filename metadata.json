@@ -1,0 +1,6 @@
+{
+  "name": "INDIA TOURING",
+  "description": "Explore Every Road. Discover Every Destination. Ultimate Indian Touring & Expedition Guide for motorcycle trips, car road trips, rail, bus, flight, and offline overland navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
